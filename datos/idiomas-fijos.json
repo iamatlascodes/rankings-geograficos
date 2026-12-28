@@ -1,0 +1,327 @@
+{
+ "grupos": {
+  "ny": {
+   "mide": "personas de 5 años o más que hablan esa lengua en casa",
+   "fuente": "Encuesta ACS 2018 (Oficina del Censo de EE. UU.), tabla del Departamento de Planificación de Nueva York",
+   "anio": 2018,
+   "url": "https://www.nyc.gov/assets/planning/download/pdf/planning-level/nyc-population/acs/top_lang_2018sf1yr_nyc.pdf",
+   "nota": "La tabla publicada solo trae las 12 lenguas o grupos mayores. Algunas filas agrupan varias lenguas."
+  },
+  "ca": {
+   "mide": "personas que saben mantener una conversación en esa lengua",
+   "fuente": "Censo de Canadá 2021 (Statistics Canada), conocimiento de lenguas, muestra del 25 %",
+   "anio": 2021,
+   "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E",
+   "nota": "Una misma persona cuenta en todas las lenguas que habla, así que la suma supera la población. Cifras redondeadas a múltiplos de 5. Término municipal, no área metropolitana."
+  },
+  "uk": {
+   "mide": "personas de 3 años o más que la tienen como lengua principal",
+   "fuente": "Censo de Inglaterra y Gales 2021 (ONS), tabla TS024, vía Nomis",
+   "anio": 2021,
+   "url": "https://www.nomisweb.co.uk/datasets/c2021ts024",
+   "nota": "Cada persona declara una sola lengua principal: quien habla bengalí en casa pero declara inglés no aparece en bengalí. El total de hablantes reales es mayor."
+  },
+  "es": {
+   "mide": "personas cuya lengua inicial (la primera que aprendieron) es esa",
+   "fuente": "INE, Encuesta de Características Esenciales de la Población y las Viviendas 2021",
+   "anio": 2021,
+   "url": "https://www.ine.es/jaxi/Tabla.htm?tpx=55732",
+   "nota": "Es el dato de toda la provincia, no de la ciudad. Es una encuesta, y solo detalla las lenguas más frecuentes; el resto va en «Otra»."
+  }
+ },
+ "estimaciones": [
+  {
+   "ciudad": "Nueva York",
+   "pais": "US",
+   "cifra": "más de 700",
+   "anio": 2025,
+   "cuenta": "Lenguas documentadas por lingüistas entre los vecinos, incluidas muchas con muy pocos hablantes.",
+   "fuente": "Ross Perlin (Endangered Language Alliance), National Geographic",
+   "url": "https://www.nationalgeographic.com/culture/article/new-york-city-700-languages"
+  },
+  {
+   "ciudad": "Londres",
+   "pais": "GB",
+   "cifra": "más de 300",
+   "anio": 2000,
+   "cuenta": "Lenguas habladas en casa por unos 896.700 escolares. Tiene más de 25 años.",
+   "fuente": "Baker y Eversley, «Multilingual Capital»; citado por la LSE",
+   "url": "https://researchonline.lse.ac.uk/id/eprint/60974"
+  },
+  {
+   "ciudad": "Barcelona",
+   "pais": "ES",
+   "cifra": "más de 300",
+   "anio": 2024,
+   "cuenta": "Lenguas habladas en la ciudad según el proyecto «Barcelona, la ciudad de las 300 lenguas». Unas 80 reúnen a la gran mayoría de hablantes.",
+   "fuente": "Catalan News, abril de 2024",
+   "url": "https://www.catalannews.com/society-science/item/more-than-300-languages-spoken-in-barcelona"
+  }
+ ],
+ "eeuu": {
+  "anio": "2009-2013",
+  "mide": "lenguas habladas en casa, como mínimo, en el área metropolitana",
+  "fuente": "Oficina del Censo de EE. UU., nota CB15-185 (3 de noviembre de 2015)",
+  "url": "https://www.census.gov/newsroom/archives/2015-pr/cb15-185.html",
+  "filas": [
+   [
+    "Nueva York",
+    192,
+    38,
+    "bengalí",
+    105765
+   ],
+   [
+    "Los Ángeles",
+    185,
+    54,
+    "indonesio",
+    12750
+   ],
+   [
+    "Washington",
+    168,
+    26,
+    "amárico",
+    43125
+   ],
+   [
+    "Seattle",
+    166,
+    22,
+    "ucraniano",
+    15850
+   ],
+   [
+    "San Francisco",
+    163,
+    40,
+    "panyabí",
+    19985
+   ],
+   [
+    "Phoenix",
+    163,
+    26,
+    "pima",
+    3050
+   ],
+   [
+    "Dallas",
+    156,
+    30,
+    "télugu",
+    12630
+   ],
+   [
+    "Chicago",
+    153,
+    29,
+    "serbio",
+    17490
+   ],
+   [
+    "Filadelfia",
+    146,
+    15,
+    "malayalam",
+    10370
+   ],
+   [
+    "Atlanta",
+    146,
+    17,
+    "suajili",
+    4195
+   ],
+   [
+    "Houston",
+    145,
+    37,
+    "tamil",
+    4690
+   ],
+   [
+    "Riverside",
+    145,
+    40,
+    "neerlandés",
+    2425
+   ],
+   [
+    "Boston",
+    138,
+    23,
+    "albanés",
+    6800
+   ],
+   [
+    "Miami",
+    128,
+    51,
+    "rumano",
+    5295
+   ],
+   [
+    "Detroit",
+    126,
+    12,
+    "siríaco",
+    23175
+   ]
+  ]
+ },
+ "ciudades": [
+  {
+   "id": "nyc",
+   "ciudad": "Nueva York",
+   "pais": "US",
+   "grupo": "ny",
+   "base": 7863680,
+   "categorias": null,
+   "lenguas": [
+    [
+     "Inglés (solo inglés en casa)",
+     4044156
+    ],
+    [
+     "Español",
+     1879960
+    ],
+    [
+     "Chino (mandarín, cantonés y otros)",
+     492945
+    ],
+    [
+     "Ruso",
+     184451
+    ],
+    [
+     "Bengalí",
+     118861
+    ],
+    [
+     "Yidis y otras lenguas germánicas occidentales",
+     98722
+    ],
+    [
+     "Francés",
+     95568
+    ],
+    [
+     "Criollo haitiano",
+     94040
+    ],
+    [
+     "Yoruba, twi, igbo y otras de África occidental",
+     82015
+    ],
+    [
+     "Árabe",
+     72749
+    ],
+    [
+     "Italiano",
+     61533
+    ],
+    [
+     "Coreano",
+     60779
+    ],
+    [
+     "Polaco",
+     51904
+    ]
+   ]
+  },
+  {
+   "id": "es08",
+   "ciudad": "Barcelona (provincia)",
+   "pais": "ES",
+   "grupo": "es",
+   "base": 5489133,
+   "categorias": null,
+   "lenguas": [
+    [
+     "Castellano",
+     2762939
+    ],
+    [
+     "Catalán",
+     1379024
+    ],
+    [
+     "Castellano y catalán",
+     600738
+    ],
+    [
+     "Otra",
+     480972
+    ],
+    [
+     "Árabe",
+     106560
+    ],
+    [
+     "Francés",
+     58552
+    ],
+    [
+     "Inglés",
+     28380
+    ],
+    [
+     "Rumano",
+     28281
+    ],
+    [
+     "Italiano",
+     27187
+    ],
+    [
+     "Alemán",
+     16500
+    ]
+   ]
+  },
+  {
+   "id": "es28",
+   "ciudad": "Madrid (provincia)",
+   "pais": "ES",
+   "grupo": "es",
+   "base": 6561518,
+   "categorias": null,
+   "lenguas": [
+    [
+     "Castellano",
+     5824070
+    ],
+    [
+     "Otra",
+     440530
+    ],
+    [
+     "Rumano",
+     131630
+    ],
+    [
+     "Árabe",
+     72797
+    ],
+    [
+     "Castellano e inglés",
+     40105
+    ],
+    [
+     "Inglés",
+     26731
+    ],
+    [
+     "Francés",
+     25654
+    ]
+   ],
+   "url": "https://www.ine.es/jaxi/Tabla.htm?tpx=55700"
+  }
+ ]
+}

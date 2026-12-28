@@ -1,0 +1,362 @@
+{
+ "nota": "Lista fija revisada a mano: Estados soberanos (miembros u observadores de la ONU) de menos de 1.000 km². Superficie de referencia e idiomas: Wikidata, con revisión manual. Las cifras de población se añaden solas en microestados.json.",
+ "paises": [
+  {
+   "iso3": "VAT",
+   "iso2": "VA",
+   "nombre": "Ciudad del Vaticano",
+   "capital": "Ciudad del Vaticano",
+   "continente": "EU",
+   "km2": 0.44,
+   "oficiales": [
+    "italiano",
+    "latín (lengua de la Santa Sede)"
+   ],
+   "otras": []
+  },
+  {
+   "iso3": "MCO",
+   "iso2": "MC",
+   "nombre": "Mónaco",
+   "capital": "Mónaco",
+   "continente": "EU",
+   "km2": 2.08,
+   "oficiales": [
+    "francés"
+   ],
+   "otras": [
+    "monegasco",
+    "italiano",
+    "inglés"
+   ]
+  },
+  {
+   "iso3": "NRU",
+   "iso2": "NR",
+   "nombre": "Nauru (Naoero)",
+   "capital": "Yaren (sede del gobierno)",
+   "continente": "OC",
+   "km2": 21.2,
+   "oficiales": [
+    "nauruano",
+    "inglés"
+   ],
+   "otras": []
+  },
+  {
+   "iso3": "TUV",
+   "iso2": "TV",
+   "nombre": "Tuvalu",
+   "capital": "Funafuti",
+   "continente": "OC",
+   "km2": 25.63,
+   "oficiales": [
+    "tuvaluano",
+    "inglés"
+   ],
+   "otras": []
+  },
+  {
+   "iso3": "SMR",
+   "iso2": "SM",
+   "nombre": "San Marino",
+   "capital": "San Marino",
+   "continente": "EU",
+   "km2": 61.2,
+   "oficiales": [
+    "italiano"
+   ],
+   "otras": [
+    "romañol"
+   ]
+  },
+  {
+   "iso3": "LIE",
+   "iso2": "LI",
+   "nombre": "Liechtenstein",
+   "capital": "Vaduz",
+   "continente": "EU",
+   "km2": 160.5,
+   "oficiales": [
+    "alemán"
+   ],
+   "otras": [
+    "dialectos alemánicos"
+   ]
+  },
+  {
+   "iso3": "MHL",
+   "iso2": "MH",
+   "nombre": "Islas Marshall",
+   "capital": "Majuro",
+   "continente": "OC",
+   "km2": 181.0,
+   "oficiales": [
+    "marshalés",
+    "inglés"
+   ],
+   "otras": []
+  },
+  {
+   "iso3": "KNA",
+   "iso2": "KN",
+   "nombre": "San Cristóbal y Nieves",
+   "capital": "Basseterre",
+   "continente": "NA",
+   "km2": 261.0,
+   "oficiales": [
+    "inglés"
+   ],
+   "otras": [
+    "criollo de base inglesa"
+   ]
+  },
+  {
+   "iso3": "MDV",
+   "iso2": "MV",
+   "nombre": "Maldivas",
+   "capital": "Malé",
+   "continente": "AS",
+   "km2": 298.0,
+   "oficiales": [
+    "maldivo (divehi)"
+   ],
+   "otras": [
+    "inglés"
+   ]
+  },
+  {
+   "iso3": "MLT",
+   "iso2": "MT",
+   "nombre": "Malta",
+   "capital": "La Valeta",
+   "continente": "EU",
+   "km2": 316.0,
+   "oficiales": [
+    "maltés",
+    "inglés"
+   ],
+   "otras": [
+    "italiano"
+   ]
+  },
+  {
+   "iso3": "GRD",
+   "iso2": "GD",
+   "nombre": "Granada (país del Caribe)",
+   "capital": "Saint George",
+   "continente": "NA",
+   "km2": 348.5,
+   "oficiales": [
+    "inglés"
+   ],
+   "otras": [
+    "criollos granadinos de base inglesa y francesa"
+   ]
+  },
+  {
+   "iso3": "VCT",
+   "iso2": "VC",
+   "nombre": "San Vicente y las Granadinas",
+   "capital": "Kingstown",
+   "continente": "NA",
+   "km2": 389.0,
+   "oficiales": [
+    "inglés"
+   ],
+   "otras": [
+    "criollo sanvicentino"
+   ]
+  },
+  {
+   "iso3": "BRB",
+   "iso2": "BB",
+   "nombre": "Barbados",
+   "capital": "Bridgetown",
+   "continente": "NA",
+   "km2": 439.0,
+   "oficiales": [
+    "inglés"
+   ],
+   "otras": [
+    "criollo barbadense (bajan)"
+   ]
+  },
+  {
+   "iso3": "ATG",
+   "iso2": "AG",
+   "nombre": "Antigua y Barbuda",
+   "capital": "Saint John",
+   "continente": "NA",
+   "km2": 440.29,
+   "oficiales": [
+    "inglés"
+   ],
+   "otras": [
+    "criollo antiguano",
+    "español"
+   ]
+  },
+  {
+   "iso3": "SYC",
+   "iso2": "SC",
+   "nombre": "Seychelles",
+   "capital": "Victoria",
+   "continente": "AF",
+   "km2": 459.0,
+   "oficiales": [
+    "criollo seychelense",
+    "inglés",
+    "francés"
+   ],
+   "otras": []
+  },
+  {
+   "iso3": "PLW",
+   "iso2": "PW",
+   "nombre": "Palaos",
+   "capital": "Ngerulmud",
+   "continente": "OC",
+   "km2": 465.55,
+   "oficiales": [
+    "palauano",
+    "inglés"
+   ],
+   "otras": []
+  },
+  {
+   "iso3": "AND",
+   "iso2": "AD",
+   "nombre": "Andorra",
+   "capital": "Andorra la Vieja",
+   "continente": "EU",
+   "km2": 468.0,
+   "oficiales": [
+    "catalán"
+   ],
+   "otras": [
+    "español",
+    "portugués",
+    "francés"
+   ]
+  },
+  {
+   "iso3": "LCA",
+   "iso2": "LC",
+   "nombre": "Santa Lucía",
+   "capital": "Castries",
+   "continente": "NA",
+   "km2": 617.0,
+   "oficiales": [
+    "inglés"
+   ],
+   "otras": [
+    "criollo santaluciano de base francesa (kwéyòl)"
+   ]
+  },
+  {
+   "iso3": "FSM",
+   "iso2": "FM",
+   "nombre": "Micronesia (Estados Federados)",
+   "capital": "Palikir",
+   "continente": "OC",
+   "km2": 702.0,
+   "oficiales": [
+    "inglés"
+   ],
+   "otras": [
+    "chuukés",
+    "pohnpeiano",
+    "kosraeano",
+    "yapés"
+   ]
+  },
+  {
+   "iso3": "SGP",
+   "iso2": "SG",
+   "nombre": "Singapur",
+   "capital": "Singapur",
+   "continente": "AS",
+   "km2": 735.6,
+   "oficiales": [
+    "inglés",
+    "malayo",
+    "chino mandarín",
+    "tamil"
+   ],
+   "otras": []
+  },
+  {
+   "iso3": "TON",
+   "iso2": "TO",
+   "nombre": "Tonga",
+   "capital": "Nukualofa",
+   "continente": "OC",
+   "km2": 748.5,
+   "oficiales": [
+    "tongano",
+    "inglés"
+   ],
+   "otras": []
+  },
+  {
+   "iso3": "DMA",
+   "iso2": "DM",
+   "nombre": "Dominica",
+   "capital": "Roseau",
+   "continente": "NA",
+   "km2": 751.1,
+   "oficiales": [
+    "inglés"
+   ],
+   "otras": [
+    "criollo dominiqués de base francesa"
+   ]
+  },
+  {
+   "iso3": "BHR",
+   "iso2": "BH",
+   "nombre": "Baréin",
+   "capital": "Manama",
+   "continente": "AS",
+   "km2": 786.5,
+   "oficiales": [
+    "árabe"
+   ],
+   "otras": [
+    "inglés",
+    "persa",
+    "urdu"
+   ]
+  },
+  {
+   "iso3": "KIR",
+   "iso2": "KI",
+   "nombre": "Kiribati",
+   "capital": "Tarawa Sur",
+   "continente": "OC",
+   "km2": 811.0,
+   "oficiales": [
+    "gilbertés",
+    "inglés"
+   ],
+   "otras": []
+  },
+  {
+   "iso3": "STP",
+   "iso2": "ST",
+   "nombre": "Santo Tomé y Príncipe",
+   "capital": "Santo Tomé",
+   "continente": "AF",
+   "km2": 964.0,
+   "oficiales": [
+    "portugués"
+   ],
+   "otras": [
+    "forro",
+    "angolar",
+    "principense"
+   ]
+  }
+ ]
+}

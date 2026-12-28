@@ -1,0 +1,17 @@
+{
+ "fuentes": {
+  "ine": {
+   "ok": "2026-12-28",
+   "error": null
+  },
+  "onu": {
+   "ok": "2026-12-28",
+   "error": null
+  },
+  "microestados": {
+   "error": null,
+   "ok": "2026-12-28"
+  }
+ },
+ "comprobado": "2026-12-28"
+}
